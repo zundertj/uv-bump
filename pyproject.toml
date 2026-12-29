@@ -1,10 +1,10 @@
 [build-system]
-requires = ["uv_build>=0.7.20,<0.8.0"]
+requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
 
 [project]
 name = "uv-bump"
-version = "0.6.0"
+version = "0.6.1"
 description = "Bump pyproject.toml dependency minimum versions to latest feasible versions."
 readme = "README.md"
 requires-python = ">=3.10"
