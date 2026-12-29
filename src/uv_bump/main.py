@@ -2,13 +2,8 @@ from __future__ import annotations
 
 import re
 import subprocess
-import sys
+import tomllib
 from pathlib import Path
-
-if sys.version_info >= (3, 11):
-    import tomllib
-else:
-    import tomli as tomllib  # type: ignore[import-untyped]  # pragma: no cover
 
 LOCK_FILE_NAME = "uv.lock"
 PYPROJECT_FILE_NAME = "pyproject.toml"

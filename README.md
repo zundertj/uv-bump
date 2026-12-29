@@ -19,7 +19,7 @@ Please make sure your code has been backed up and/or version controlled in case 
 * Workspace support.
 * Speed and power of UV; uv-bump does the minimum possible on top of UV.
 * Zero config & no interactivity required, just run `uv-bump` in your projects root directory.
-* Runs on Python 3.10+ without any dependencies other than [UV](https://github.com/astral-sh/uv).
+* Runs on Python 3.11+ without any dependencies other than [UV](https://github.com/astral-sh/uv).
 
 ## Howto
 

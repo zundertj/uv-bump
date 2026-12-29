@@ -2,7 +2,7 @@
 .PHONY: testall
 .PRECIOUS: .venv-%/pyvenv.cfg
 
-PYTHON_VERSIONS := 3.10 3.11 3.12 3.13 3.14 3.15
+PYTHON_VERSIONS := 3.11 3.12 3.13 3.14 3.15
 TEST_TARGETS := $(addprefix .tests-,$(PYTHON_VERSIONS))
 
 testall: $(TEST_TARGETS)
