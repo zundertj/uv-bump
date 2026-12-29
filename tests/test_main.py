@@ -1,5 +1,5 @@
 import subprocess
-import sys
+import tomllib
 from pathlib import Path
 from unittest.mock import patch
 
@@ -12,11 +12,6 @@ from uv_bump.main import (
     collect_all_pyproject_files,
     run_uv_sync,
 )
-
-if sys.version_info >= (3, 11):
-    import tomllib
-else:
-    import tomli as tomllib  # type: ignore[import-untyped]  # pragma: no cover
 
 
 @pytest.fixture

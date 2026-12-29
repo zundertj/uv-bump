@@ -7,10 +7,8 @@ name = "uv-bump"
 version = "0.6.1"
 description = "Bump pyproject.toml dependency minimum versions to latest feasible versions."
 readme = "README.md"
-requires-python = ">=3.10"
-dependencies = [
-    "tomli>=2.3.0; python_version<'3.11'",
-]
+requires-python = ">=3.11"
+dependencies = []
 authors = [{ name = "Jeroen van Zundert", email = "mail@jeroenvanzundert.nl" }]
 license = "MIT"
 license-files = ["LICENSE"]
@@ -19,7 +17,6 @@ classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Topic :: Software Development :: Build Tools",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -33,10 +30,10 @@ Issues = "https://github.com/zundertj/uv-bump/issues"
 
 [dependency-groups]
 dev = [
-    "mypy>=1.19.0",
-    "pytest>=9.0.2",
-    "pytest-cov>=7.0.0",
-    "ruff>=0.14.8",
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.8",
 ]
 
 [tool.pytest]
@@ -47,7 +44,7 @@ uv-bump = "uv_bump.cli:cli"
 
 [tool.ruff.lint]
 select = ["ALL"]
-ignore = ["COM812", "D100", "D104", "D103", "D203", "D212"]
+ignore = ["COM812", "CPY001", "D100", "D104", "D103", "D203", "D212"]
 
 [tool.ruff.lint.per-file-ignores]
 "**/{tests}/*" = ["D1", "S101"]
